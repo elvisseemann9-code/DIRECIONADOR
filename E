@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="0;url=https://viralmax.com.br/apartirde199">
+    <script>
+        window.location.replace("https://viralmax.com.br/apartirde199");
+    </script>
+</head>
+<body></body>
+</html>
